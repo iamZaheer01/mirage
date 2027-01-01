@@ -1,4 +1,4 @@
-import { FIRST, LAST, SEVERITY, build, byCountry, count, harvest, label, rainWords, sum, tally, tonnes, verdict, worst, yieldWords } from "./model.js";
+import { FIRST, LAST, SEVERITY, build, byCountry, count, harvest, label, rainWords, sum, tally, tonnes, verdict, worst, yieldWords } from "./model.js?v=dev";
 
 const $ = (id) => document.getElementById(id);
 const SVG = "http://www.w3.org/2000/svg";
@@ -426,7 +426,7 @@ async function load() {
   $("cover-text").textContent = "Loading 39,217 harvests";
   $("retry").hidden = true;
   try {
-    const get = async (name) => { const answer = await fetch(`data/${name}.json`); if (!answer.ok) throw new Error(answer.status); return answer.json(); };
+    const get = async (name) => { const answer = await fetch(`data/${name}.json?v=dev`); if (!answer.ok) throw new Error(answer.status); return answer.json(); };
     const [map, harvests, table] = await Promise.all([get("map"), get("harvests"), get("findings")]);
     model = build(map, harvests);
     findings = table;

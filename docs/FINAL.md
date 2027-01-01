@@ -42,6 +42,10 @@ Countries differ a great deal: 38% missed in Malawi, 85% in Benin, where luck al
 Rain misses 43.6% here and 43.4% in the first table because this comparison leaves out harvests without
 satellite data (844 country-wide failures instead of 895).
 
+Plant health was judged on the order of the years and rain on its actual millimetres, which the plan did not
+spell out. Judging plant health on its actual values too gives 30.2% and 48.6% instead of 28.7% and 48.8%, so
+the answer is the same either way.
+
 The lead disappeared. It had looked solid, with a range well clear of zero, but it was found by searching
 through results and rested on 10 country-years. This is why some countries were locked away.
 

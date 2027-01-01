@@ -95,3 +95,13 @@ def test_numbers_written_in_the_page_are_the_real_ones():
     assert f"{sum(half['seasons'] for half in published()):,} harvests" in page
     unseen = read(RESULTS / "locked.json")["question_2"]
     assert f"{unseen['wide_missed_rain']:.0%}{unseen['wide_missed_plants']:.0%}" in page
+
+
+def test_every_site_file_gets_a_new_address_with_each_release():
+    """The publishing step swaps v=dev for the release, so browsers never mix old and new files."""
+    page, script, style = (
+        (SITE / f).read_text(encoding="utf-8") for f in ("index.html", "app.js", "app.css")
+    )
+    assert 'href="app.css?v=dev"' in page and 'src="app.js?v=dev"' in page
+    assert 'from "./model.js?v=dev"' in script and ".json?v=dev`" in script
+    assert all("?v=dev" in line for line in style.splitlines() if line.startswith("@import"))

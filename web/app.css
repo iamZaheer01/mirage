@@ -2,8 +2,8 @@
  * nav: top bar, wordmark and three page links · signature: the year strip, a window dragged along 43 years of failures · states: loading, error, no record, country, region
  * axes: mid/grotesk-sans/chromatic-magenta · posture: restrained · contrast: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: H, magenta is held for unpaid failures so controls are ink */
-@import url("./tokens.css");
-@import url("./base.css");
+@import url("./tokens.css?v=dev");
+@import url("./base.css?v=dev");
 
 :root {
   --unpaid: var(--color-accent);
@@ -204,3 +204,4 @@ summary { font: 500 var(--text-sm) / 1.4 var(--font-display); cursor: pointer; p
   .meter { gap: var(--space-2xs); }
   .tabs button { min-height: 40px; }
 }
+@media (max-width: 359px) { .bar-in { gap: var(--space-sm); } .bar nav { gap: var(--space-sm); } }
