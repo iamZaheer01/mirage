@@ -1,0 +1,520 @@
+{
+  "question_1": {
+    "countries": 12,
+    "records": 713,
+    "seasons": 19607,
+    "first_harvest": 1982,
+    "last_harvest": 2024,
+    "contracts": {
+      "main": {
+        "paid_in_good_seasons": 0.14987864077669902,
+        "failed": {
+          "failures": 2829,
+          "country_years": 303,
+          "missed": 0.616825733474726,
+          "range95": [
+            0.5475222357717503,
+            0.6875798265110888
+          ],
+          "luck": 0.7896277473969783,
+          "average_payment": 0.25267048086838223
+        },
+        "severe": {
+          "failures": 1253,
+          "country_years": 218,
+          "missed": 0.5466879489225858,
+          "range95": [
+            0.46740062597809073,
+            0.6340480035055706
+          ],
+          "luck": 0.7901994729884798,
+          "average_payment": 0.31537469206247415
+        },
+        "failed_wide": {
+          "failures": 895,
+          "country_years": 40,
+          "missed": 0.4335195530726257,
+          "range95": [
+            0.3092624411352934,
+            0.5886020034556524
+          ],
+          "luck": 0.7919776237121399,
+          "average_payment": 0.4124319811608062
+        },
+        "failed_alone": {
+          "failures": 1934,
+          "country_years": 263,
+          "missed": 0.7016546018614271,
+          "range95": [
+            0.6465508408705484,
+            0.7586078068493805
+          ],
+          "luck": 0.7885402917082143,
+          "average_payment": 0.1787374184269554
+        }
+      },
+      "driest3": {
+        "paid_in_good_seasons": 0.17860032362459546,
+        "failed": {
+          "failures": 2829,
+          "country_years": 303,
+          "missed": 0.6846942382467303,
+          "range95": [
+            0.6225736203637239,
+            0.7443245635032429
+          ],
+          "luck": 0.7847074773331694,
+          "average_payment": 0.2123205361829591
+        },
+        "severe": {
+          "failures": 1253,
+          "country_years": 218,
+          "missed": 0.6440542697525937,
+          "range95": [
+            0.566786649520692,
+            0.7195931189423231
+          ],
+          "luck": 0.7872825173517284,
+          "average_payment": 0.23601833157400642
+        },
+        "failed_wide": {
+          "failures": 895,
+          "country_years": 40,
+          "missed": 0.5810055865921788,
+          "range95": [
+            0.4402137277173787,
+            0.7291714449541283
+          ],
+          "luck": 0.7832376751357967,
+          "average_payment": 0.31157830936424186
+        },
+        "failed_alone": {
+          "failures": 1934,
+          "country_years": 263,
+          "missed": 0.7326783867631851,
+          "range95": [
+            0.6748738581472092,
+            0.78874610190459
+          ],
+          "luck": 0.7853876598391923,
+          "average_payment": 0.1663868717583221
+        }
+      },
+      "one_in_ten": {
+        "paid_in_good_seasons": 0.07645631067961164,
+        "failed": {
+          "failures": 2829,
+          "country_years": 303,
+          "missed": 0.7712972781901732,
+          "range95": [
+            0.7033441506364355,
+            0.8327387796554424
+          ],
+          "luck": 0.8852023525591817,
+          "average_payment": 0.15431163409062787
+        },
+        "severe": {
+          "failures": 1253,
+          "country_years": 218,
+          "missed": 0.7031125299281724,
+          "range95": [
+            0.6200590653911535,
+            0.781033909574468
+          ],
+          "luck": 0.8856334461425042,
+          "average_payment": 0.20419763070135477
+        },
+        "failed_wide": {
+          "failures": 895,
+          "country_years": 40,
+          "missed": 0.6145251396648045,
+          "range95": [
+            0.47639230612697947,
+            0.7552181664841832
+          ],
+          "luck": 0.8837940636309073,
+          "average_payment": 0.27172043118785383
+        },
+        "failed_alone": {
+          "failures": 1934,
+          "country_years": 263,
+          "missed": 0.843846949327818,
+          "range95": [
+            0.7987699354029886,
+            0.8834972782478421
+          ],
+          "luck": 0.8858540684799707,
+          "average_payment": 0.09997819386207704
+        }
+      }
+    },
+    "by_country": [
+      {
+        "country": "Malawi",
+        "failures": 283,
+        "missed": 0.37809187279151946,
+        "luck": 0.7980254841294893
+      },
+      {
+        "country": "Niger",
+        "failures": 736,
+        "missed": 0.5149456521739131,
+        "luck": 0.751800642538827
+      },
+      {
+        "country": "South Africa",
+        "failures": 58,
+        "missed": 0.5344827586206896,
+        "luck": 0.8133934319479322
+      },
+      {
+        "country": "Chad",
+        "failures": 183,
+        "missed": 0.5956284153005464,
+        "luck": 0.7854365631035088
+      },
+      {
+        "country": "Sudan",
+        "failures": 431,
+        "missed": 0.6310904872389791,
+        "luck": 0.7923232897632845
+      },
+      {
+        "country": "Lesotho",
+        "failures": 208,
+        "missed": 0.6346153846153846,
+        "luck": 0.7720460845460846
+      },
+      {
+        "country": "Ghana",
+        "failures": 45,
+        "missed": 0.7111111111111111,
+        "luck": 0.830908905908906
+      },
+      {
+        "country": "Senegal",
+        "failures": 474,
+        "missed": 0.7215189873417721,
+        "luck": 0.7668470073366909
+      },
+      {
+        "country": "Togo",
+        "failures": 129,
+        "missed": 0.7829457364341085,
+        "luck": 0.8260289965299326
+      },
+      {
+        "country": "Zimbabwe",
+        "failures": 105,
+        "missed": 0.8380952380952381,
+        "luck": 0.9469047619047625
+      },
+      {
+        "country": "Benin",
+        "failures": 134,
+        "missed": 0.8507462686567164,
+        "luck": 0.8540228457257492
+      },
+      {
+        "country": "Mauritania",
+        "failures": 43,
+        "missed": 0.8837209302325582,
+        "luck": 0.939618483052135
+      }
+    ],
+    "countries_equal": {
+      "missed": 0.673082736884378,
+      "luck": 0.8231130413739419
+    },
+    "harvests_without_rain": 0,
+    "check_wrong_year": [
+      0.7896783315659244,
+      0.7571580063626723,
+      0.7971014492753623,
+      0.8016967126193001,
+      0.7896783315659244,
+      0.7702368328031106,
+      0.7847295864262991,
+      0.7925061859314245,
+      0.7589254153411099,
+      0.8059384941675504
+    ]
+  },
+  "question_2": {
+    "harvests": 18830,
+    "all_failures": 2708,
+    "country_wide_failures": 844,
+    "rain_pays": 0.20419543281996813,
+    "plants_pay": 0.18385554965480616,
+    "all_missed_rain": 0.6185376661742984,
+    "all_missed_plants": 0.6573116691285081,
+    "wide_missed_rain": 0.43601895734597157,
+    "wide_missed_plants": 0.4881516587677725,
+    "wide_gain_range95": [
+      -0.12337765083018247,
+      0.026877826998660613
+    ],
+    "events": [
+      {
+        "country": "Chad",
+        "harvest_year": 2000,
+        "failures": 22,
+        "missed_rain": 19,
+        "missed_plants": 19
+      },
+      {
+        "country": "Ghana",
+        "harvest_year": 2011,
+        "failures": 7,
+        "missed_rain": 7,
+        "missed_plants": 6
+      },
+      {
+        "country": "Ghana",
+        "harvest_year": 2013,
+        "failures": 4,
+        "missed_rain": 1,
+        "missed_plants": 0
+      },
+      {
+        "country": "Ghana",
+        "harvest_year": 2014,
+        "failures": 4,
+        "missed_rain": 3,
+        "missed_plants": 1
+      },
+      {
+        "country": "Lesotho",
+        "harvest_year": 1991,
+        "failures": 15,
+        "missed_rain": 9,
+        "missed_plants": 15
+      },
+      {
+        "country": "Lesotho",
+        "harvest_year": 1992,
+        "failures": 15,
+        "missed_rain": 3,
+        "missed_plants": 0
+      },
+      {
+        "country": "Lesotho",
+        "harvest_year": 2002,
+        "failures": 11,
+        "missed_rain": 11,
+        "missed_plants": 11
+      },
+      {
+        "country": "Lesotho",
+        "harvest_year": 2007,
+        "failures": 12,
+        "missed_rain": 10,
+        "missed_plants": 0
+      },
+      {
+        "country": "Lesotho",
+        "harvest_year": 2008,
+        "failures": 16,
+        "missed_rain": 16,
+        "missed_plants": 16
+      },
+      {
+        "country": "Lesotho",
+        "harvest_year": 2016,
+        "failures": 15,
+        "missed_rain": 0,
+        "missed_plants": 0
+      },
+      {
+        "country": "Lesotho",
+        "harvest_year": 2018,
+        "failures": 13,
+        "missed_rain": 13,
+        "missed_plants": 13
+      },
+      {
+        "country": "Malawi",
+        "harvest_year": 1992,
+        "failures": 39,
+        "missed_rain": 0,
+        "missed_plants": 4
+      },
+      {
+        "country": "Malawi",
+        "harvest_year": 1994,
+        "failures": 29,
+        "missed_rain": 0,
+        "missed_plants": 11
+      },
+      {
+        "country": "Malawi",
+        "harvest_year": 2005,
+        "failures": 53,
+        "missed_rain": 11,
+        "missed_plants": 17
+      },
+      {
+        "country": "Mauritania",
+        "harvest_year": 2002,
+        "failures": 5,
+        "missed_rain": 5,
+        "missed_plants": 0
+      },
+      {
+        "country": "Mauritania",
+        "harvest_year": 2004,
+        "failures": 8,
+        "missed_rain": 8,
+        "missed_plants": 4
+      },
+      {
+        "country": "Mauritania",
+        "harvest_year": 2011,
+        "failures": 8,
+        "missed_rain": 4,
+        "missed_plants": 4
+      },
+      {
+        "country": "Niger",
+        "harvest_year": 1984,
+        "failures": 71,
+        "missed_rain": 0,
+        "missed_plants": 16
+      },
+      {
+        "country": "Niger",
+        "harvest_year": 1990,
+        "failures": 69,
+        "missed_rain": 7,
+        "missed_plants": 2
+      },
+      {
+        "country": "Niger",
+        "harvest_year": 1997,
+        "failures": 67,
+        "missed_rain": 14,
+        "missed_plants": 12
+      },
+      {
+        "country": "Senegal",
+        "harvest_year": 2007,
+        "failures": 57,
+        "missed_rain": 47,
+        "missed_plants": 57
+      },
+      {
+        "country": "South Africa",
+        "harvest_year": 1992,
+        "failures": 11,
+        "missed_rain": 2,
+        "missed_plants": 0
+      },
+      {
+        "country": "Sudan",
+        "harvest_year": 1983,
+        "failures": 11,
+        "missed_rain": 4,
+        "missed_plants": 11
+      },
+      {
+        "country": "Sudan",
+        "harvest_year": 1984,
+        "failures": 14,
+        "missed_rain": 0,
+        "missed_plants": 4
+      },
+      {
+        "country": "Sudan",
+        "harvest_year": 1989,
+        "failures": 11,
+        "missed_rain": 10,
+        "missed_plants": 9
+      },
+      {
+        "country": "Sudan",
+        "harvest_year": 1990,
+        "failures": 30,
+        "missed_rain": 0,
+        "missed_plants": 0
+      },
+      {
+        "country": "Sudan",
+        "harvest_year": 1993,
+        "failures": 20,
+        "missed_rain": 14,
+        "missed_plants": 20
+      },
+      {
+        "country": "Sudan",
+        "harvest_year": 2009,
+        "failures": 35,
+        "missed_rain": 14,
+        "missed_plants": 6
+      },
+      {
+        "country": "Sudan",
+        "harvest_year": 2011,
+        "failures": 32,
+        "missed_rain": 20,
+        "missed_plants": 32
+      },
+      {
+        "country": "Sudan",
+        "harvest_year": 2012,
+        "failures": 22,
+        "missed_rain": 22,
+        "missed_plants": 21
+      },
+      {
+        "country": "Sudan",
+        "harvest_year": 2015,
+        "failures": 19,
+        "missed_rain": 13,
+        "missed_plants": 14
+      },
+      {
+        "country": "Sudan",
+        "harvest_year": 2021,
+        "failures": 17,
+        "missed_rain": 16,
+        "missed_plants": 17
+      },
+      {
+        "country": "Sudan",
+        "harvest_year": 2023,
+        "failures": 16,
+        "missed_rain": 16,
+        "missed_plants": 16
+      },
+      {
+        "country": "Zimbabwe",
+        "harvest_year": 2008,
+        "failures": 18,
+        "missed_rain": 18,
+        "missed_plants": 13
+      },
+      {
+        "country": "Zimbabwe",
+        "harvest_year": 2015,
+        "failures": 15,
+        "missed_rain": 15,
+        "missed_plants": 15
+      },
+      {
+        "country": "Zimbabwe",
+        "harvest_year": 2016,
+        "failures": 15,
+        "missed_rain": 6,
+        "missed_plants": 15
+      },
+      {
+        "country": "Zimbabwe",
+        "harvest_year": 2019,
+        "failures": 18,
+        "missed_rain": 10,
+        "missed_plants": 11
+      }
+    ],
+    "success": false
+  }
+}

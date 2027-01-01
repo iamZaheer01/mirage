@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mirage: when African harvests failed, did drought insurance pay?</title>
+<meta name="description" content="A map of 39,217 real harvests in 24 African countries, showing which ones failed and whether rainfall insurance would have paid.">
+<link rel="canonical" href="https://iamzaheer01.github.io/mirage/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://iamzaheer01.github.io/mirage/">
+<meta property="og:title" content="When the harvest failed, did the insurance pay?">
+<meta property="og:description" content="39,217 real harvests in 24 African countries. Drought insurance paid nothing in two of every three crop failures.">
+<meta property="og:image" content="https://iamzaheer01.github.io/mirage/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#story">Skip to the harvest details</a>
+<header class="bar">
+  <div class="container bar-in">
+    <a class="mark" href="./" aria-label="Mirage, start again">Mirage</a>
+    <nav aria-label="On this page">
+      <a href="#map">Map</a>
+      <a href="#findings">Findings</a>
+      <a href="#method">Method</a>
+      <a href="https://github.com/iamZaheer01/mirage">Code</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="tool container" id="map" aria-labelledby="title">
+  <div class="intro">
+    <h1 id="title">When the harvest failed, did the insurance pay?</h1>
+    <p class="lead">Real harvests in 24 African countries, tested against rainfall insurance.</p>
+  </div>
+
+  <div class="work">
+    <form class="filters" id="filters" aria-label="Choose what the map shows">
+      <label>Crop
+        <select name="crop" autocomplete="off">
+          <option value="">All crops</option><option>Maize</option><option>Sorghum</option><option>Millet</option>
+        </select>
+      </label>
+      <label>Country <select name="country" autocomplete="off"><option value="">All countries</option></select></label>
+      <label>Region <select name="region" autocomplete="off" disabled><option value="">Pick a country first</option></select></label>
+      <fieldset>
+        <legend>Pays in the driest</legend>
+        <div class="seg">
+          <label><input type="radio" name="contract" value="ten" autocomplete="off"><span>1 in 10</span></label>
+          <label><input type="radio" name="contract" value="five" autocomplete="off" checked><span>1 in 5</span></label>
+          <label><input type="radio" name="contract" value="three" autocomplete="off"><span>1 in 3</span></label>
+          <span class="unit">years</span>
+        </div>
+      </fieldset>
+    </form>
+
+    <div class="sheet" id="sheet" data-state="loading">
+      <svg id="africa" role="img" aria-label="Map of harvest regions in Africa. Use the country and region lists above to choose a region with the keyboard."></svg>
+      <ul class="legend" aria-label="Map colours">
+        <li><i class="key unpaid"></i>Crop failed, paid nothing</li>
+        <li><i class="key paid"></i>Crop failed, paid</li>
+        <li><i class="key extra"></i>No failure, paid anyway</li>
+        <li><i class="key fine"></i>No failure, no payout</li>
+        <li><i class="key none"></i>No record this year</li>
+      </ul>
+      <button class="ghost reset" id="reset" type="button" hidden>Show all countries</button>
+      <div class="cover" id="cover" role="status"><p id="cover-text">Loading 39,217 harvests</p><button class="ghost" id="retry" type="button" hidden>Try again</button></div>
+    </div>
+
+    <div class="time">
+      <div class="time-head">
+        <button class="play" id="play" type="button" aria-label="Play the years"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path class="tri" d="M4 2.5v11l9-5.5z"/><path class="two" d="M4 3h3v10H4zM9 3h3v10H9z"/></svg></button>
+        <output class="year" id="year" for="when">2005</output>
+        <p class="tally" id="tally" role="status"></p>
+      </div>
+      <div class="strip">
+        <svg id="strip" aria-hidden="true"></svg>
+        <input type="range" id="when" name="year" min="1982" max="2024" step="1" value="2005" aria-label="Harvest year">
+      </div>
+      <div class="ticks" id="ticks" aria-hidden="true"></div>
+    </div>
+  </div>
+
+  <section class="story" id="story" aria-label="Details" tabindex="-1">
+    <noscript><p>The map needs JavaScript. The findings below do not.</p></noscript>
+  </section>
+</section>
+
+<section class="findings container" id="findings" aria-labelledby="findings-title">
+  <div class="result">
+    <h2 id="findings-title">Two failures in three got nothing</h2>
+    <p>Across 24 countries and 43 years, the insurance paid nothing in <b class="n">3,884</b> of <b class="n">5,903</b> crop failures. Paying in random years would have missed <b class="n">80%</b> of them, so rain does help, but not much.</p>
+    <p>Half the countries were locked away until one final test. The insurance missed <b class="n">70%</b> of failures in the first half, and <b class="n">62%</b> in the unseen half.</p>
+  </div>
+  <div class="table-wrap">
+    <table id="countries">
+      <caption>How often failures got nothing, by country, when it pays in the driest 1 in 5 years. The dark tick marks random years. Countries with few failures are less certain.</caption>
+      <thead><tr>
+        <th scope="col"><button type="button" data-sort="n">Country</button></th>
+        <th scope="col" class="num"><button type="button" data-sort="failures">Failures</button></th>
+        <th scope="col" aria-sort="ascending" class="wide"><button type="button" data-sort="missed">Paid nothing</button></th>
+        <th scope="col" class="num"><button type="button" data-sort="luck">Random years</button></th>
+      </tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</section>
+
+<section class="false container" aria-labelledby="false-title">
+  <div>
+    <h2 id="false-title">The improvement that wasn’t real</h2>
+    <p>Satellite plant health looked far better than rain in country-wide failures. In countries kept unseen, the advantage vanished. It would have been an easy mistake to publish.</p>
+  </div>
+  <table>
+    <caption>Share of country-wide failures that got nothing</caption>
+    <thead><tr><th scope="col">Countries</th><th scope="col" class="num">Rain</th><th scope="col" class="num">Plant health</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Where the idea was found</th><td class="num">48%</td><td class="num">29%</td></tr>
+      <tr><th scope="row">Kept unseen until the end</th><td class="num">44%</td><td class="num">49%</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="method container" id="method" aria-labelledby="method-title">
+  <h2 id="method-title">How it was tested</h2>
+  <dl>
+    <div><dt>Crop failure</dt><dd>A harvest at least 30% below normal. Normal is the middle value of the region’s other harvests within five years either side.</dd></div>
+    <div><dt>The insurance</dt><dd>It pays when rain over the growing season is among the driest 1 in 5 years for that region, and pays in full at 1 in 20. Real companies’ contracts differ.</dd></div>
+    <div><dt>Not every failure is drought</dt><dd>Pests, war, floods and prices also ruin harvests, and rainfall insurance isn’t meant to cover them.</dd></div>
+    <div><dt>Regions, not farms</dt><dd>Each harvest is an average for a whole region. A single farm can do much better or worse.</dd></div>
+    <div><dt>Uneven records</dt><dd>There are fewer harvest records before 1997 and after 2017, so a short bar doesn’t always mean a good year.</dd></div>
+    <div><dt>Several harvests, one colour</dt><dd>Where a region had more than one harvest in a year, the map shows the worst result. All the totals count every harvest.</dd></div>
+  </dl>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="container">
+    <p>Harvests: <a href="https://github.com/HarvestStat/HarvestStat-Africa">HarvestStat Africa 1.2</a>. Rain: <a href="https://www.chc.ucsb.edu/data/chirps3">CHIRPS 3.0</a>. Plant health: <a href="https://www.star.nesdis.noaa.gov/smcd/emb/vci/VH/index.php">NOAA STAR</a>.</p>
+    <p>Built by Mohammad Zaheer Shaik. A student research project, not insurance advice.</p>
+  </div>
+</footer>
+<div class="tip" id="tip" aria-hidden="true" hidden></div>
+</body>
+</html>

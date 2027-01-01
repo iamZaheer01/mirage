@@ -1,0 +1,235 @@
+{
+  "countries": 12,
+  "records": 882,
+  "seasons": 19610,
+  "first_harvest": 1982,
+  "last_harvest": 2024,
+  "contracts": {
+    "main": {
+      "paid_in_good_seasons": 0.15074671745013532,
+      "failed": {
+        "failures": 3074,
+        "country_years": 263,
+        "missed": 0.6958360442420299,
+        "range95": [
+          0.6424420439241193,
+          0.7505759044151441
+        ],
+        "luck": 0.8072906685721246,
+        "average_payment": 0.1988174481503001
+      },
+      "severe": {
+        "failures": 1469,
+        "country_years": 197,
+        "missed": 0.6650782845473111,
+        "range95": [
+          0.5972122547483414,
+          0.7316244944579774
+        ],
+        "luck": 0.80933347489655,
+        "average_payment": 0.22313214268720535
+      },
+      "failed_wide": {
+        "failures": 265,
+        "country_years": 10,
+        "missed": 0.47924528301886793,
+        "range95": [
+          0.30580221333269453,
+          0.717193552061973
+        ],
+        "luck": 0.7939839694384574,
+        "average_payment": 0.3914946450742259
+      },
+      "failed_alone": {
+        "failures": 2809,
+        "country_years": 253,
+        "missed": 0.7162691349234603,
+        "range95": [
+          0.6586456088077427,
+          0.7708915384983439
+        ],
+        "luck": 0.8085460175469985,
+        "average_payment": 0.18064035410087315
+      }
+    },
+    "driest3": {
+      "paid_in_good_seasons": 0.18662924726871805,
+      "failed": {
+        "failures": 3074,
+        "country_years": 263,
+        "missed": 0.7153545868575146,
+        "range95": [
+          0.6635297929906249,
+          0.7661303819226999
+        ],
+        "luck": 0.7820060524524235,
+        "average_payment": 0.18809238931016947
+      },
+      "severe": {
+        "failures": 1469,
+        "country_years": 197,
+        "missed": 0.7127297481279782,
+        "range95": [
+          0.6502714753221077,
+          0.7746186457605113
+        ],
+        "luck": 0.7817801750916619,
+        "average_payment": 0.19206311460076672
+      },
+      "failed_wide": {
+        "failures": 265,
+        "country_years": 10,
+        "missed": 0.6566037735849056,
+        "range95": [
+          0.48895347256213634,
+          0.7910773998858166
+        ],
+        "luck": 0.7665605010034888,
+        "average_payment": 0.22481923401138784
+      },
+      "failed_alone": {
+        "failures": 2809,
+        "country_years": 253,
+        "missed": 0.7208971164115343,
+        "range95": [
+          0.6603176023870064,
+          0.7738672248316463
+        ],
+        "luck": 0.7834631799476058,
+        "average_payment": 0.1846275926402432
+      }
+    },
+    "one_in_ten": {
+      "paid_in_good_seasons": 0.06835722160970231,
+      "failed": {
+        "failures": 3074,
+        "country_years": 263,
+        "missed": 0.8214053350683149,
+        "range95": [
+          0.7776541888879961,
+          0.8654638583187916
+        ],
+        "luck": 0.9019102855671269,
+        "average_payment": 0.12309812454342381
+      },
+      "severe": {
+        "failures": 1469,
+        "country_years": 197,
+        "missed": 0.8039482641252553,
+        "range95": [
+          0.746961984574157,
+          0.854475945998173
+        ],
+        "luck": 0.9014299765141406,
+        "average_payment": 0.14018319581600985
+      },
+      "failed_wide": {
+        "failures": 265,
+        "country_years": 10,
+        "missed": 0.6377358490566037,
+        "range95": [
+          0.464908624451208,
+          0.8598612817362816
+        ],
+        "luck": 0.8870839562626256,
+        "average_payment": 0.2845034394335595
+      },
+      "failed_alone": {
+        "failures": 2809,
+        "country_years": 253,
+        "missed": 0.8387326450694197,
+        "range95": [
+          0.7951220470844047,
+          0.880874358436024
+        ],
+        "luck": 0.9033089958788723,
+        "average_payment": 0.1078712080443544
+      }
+    }
+  },
+  "by_country": [
+    {
+      "country": "Burkina Faso",
+      "failures": 433,
+      "missed": 0.5404157043879908,
+      "luck": 0.7840728475282591
+    },
+    {
+      "country": "Mali",
+      "failures": 115,
+      "missed": 0.591304347826087,
+      "luck": 0.801538107943821
+    },
+    {
+      "country": "Tanzania, United Republic of",
+      "failures": 141,
+      "missed": 0.6382978723404256,
+      "luck": 0.6976010102838046
+    },
+    {
+      "country": "Angola",
+      "failures": 64,
+      "missed": 0.640625,
+      "luck": 0.8166316526610644
+    },
+    {
+      "country": "Ethiopia",
+      "failures": 102,
+      "missed": 0.6568627450980392,
+      "luck": 0.8640843519067658
+    },
+    {
+      "country": "Kenya",
+      "failures": 376,
+      "missed": 0.6888297872340425,
+      "luck": 0.7955031119208414
+    },
+    {
+      "country": "Somalia",
+      "failures": 859,
+      "missed": 0.7077997671711292,
+      "luck": 0.7875502034252347
+    },
+    {
+      "country": "Nigeria",
+      "failures": 99,
+      "missed": 0.7474747474747475,
+      "luck": 0.8296939988116456
+    },
+    {
+      "country": "Zambia",
+      "failures": 771,
+      "missed": 0.788586251621271,
+      "luck": 0.8611076737397331
+    },
+    {
+      "country": "South Sudan",
+      "failures": 24,
+      "missed": 0.7916666666666666,
+      "luck": 0.7431319170136291
+    },
+    {
+      "country": "Mozambique",
+      "failures": 88,
+      "missed": 0.7954545454545454,
+      "luck": 0.7979567053369123
+    }
+  ],
+  "countries_equal": {
+    "missed": 0.6897561304795405,
+    "luck": 0.7980792345974284
+  },
+  "harvests_without_rain": 0,
+  "check_wrong_year": [
+    0.7905009759271308,
+    0.791476903057905,
+    0.8022121014964216,
+    0.7862719583604424,
+    0.7615484710474951,
+    0.8155497722836695,
+    0.7813923227065712,
+    0.7869225764476252,
+    0.7478854912166558,
+    0.8168510084580352
+  ]
+}

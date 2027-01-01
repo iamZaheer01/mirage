@@ -1,0 +1,292 @@
+{
+  "failures": 3074,
+  "rules": {
+    "total": {
+      "missed": 0.6958360442420299,
+      "missed_countries_equal": 0.6897561304795405,
+      "gain_range95": [
+        0.0,
+        0.0
+      ],
+      "pays": 0.19031106578276388,
+      "paid_in_good_seasons": 0.15074671745013532
+    },
+    "capped_0.75": {
+      "missed": 0.6938841899804814,
+      "missed_countries_equal": 0.6876339061199581,
+      "gain_range95": [
+        -0.03132463747746606,
+        0.03327647366428444
+      ],
+      "pays": 0.18750637429882713,
+      "paid_in_good_seasons": 0.14623634359025758
+    },
+    "capped_1.0": {
+      "missed": 0.6873780091086532,
+      "missed_countries_equal": 0.6960229157347079,
+      "gain_range95": [
+        -0.013425830999313004,
+        0.03106025351238757
+      ],
+      "pays": 0.18510963793982663,
+      "paid_in_good_seasons": 0.1442317329858675
+    },
+    "capped_1.25": {
+      "missed": 0.6883539362394274,
+      "missed_countries_equal": 0.6897996031079315,
+      "gain_range95": [
+        -0.008860636946621642,
+        0.026009742027354718
+      ],
+      "pays": 0.1882712901580826,
+      "paid_in_good_seasons": 0.14894256790618424
+    },
+    "capped_1.5": {
+      "missed": 0.6922576447625244,
+      "missed_countries_equal": 0.6917626991310607,
+      "gain_range95": [
+        -0.010036524970464058,
+        0.020286080374756654
+      ],
+      "pays": 0.19020907700152984,
+      "paid_in_good_seasons": 0.15154856169189135
+    },
+    "peak_2": {
+      "missed": 0.710149642160052,
+      "missed_countries_equal": 0.7273654342275577,
+      "gain_range95": [
+        -0.04311469138658079,
+        0.014727861200948286
+      ],
+      "pays": 0.19153493115757267,
+      "paid_in_good_seasons": 0.16237345895559788
+    },
+    "peak_2_capped": {
+      "missed": 0.717957059206246,
+      "missed_countries_equal": 0.7359776160789804,
+      "gain_range95": [
+        -0.05346057486520643,
+        0.008402992901282743
+      ],
+      "pays": 0.18449770525242223,
+      "paid_in_good_seasons": 0.15585847449133006
+    },
+    "peak_3": {
+      "missed": 0.69355888093689,
+      "missed_countries_equal": 0.7099335189107723,
+      "gain_range95": [
+        -0.024762123197903014,
+        0.03032333015878698
+      ],
+      "pays": 0.19270780214176442,
+      "paid_in_good_seasons": 0.15505663024957403
+    },
+    "peak_3_capped": {
+      "missed": 0.7042940793754067,
+      "missed_countries_equal": 0.7270714971456906,
+      "gain_range95": [
+        -0.039115113945379074,
+        0.02197612070367995
+      ],
+      "pays": 0.18393676695563488,
+      "paid_in_good_seasons": 0.14914302896662324
+    },
+    "peak_4": {
+      "missed": 0.6968119713728042,
+      "missed_countries_equal": 0.7032959886537514,
+      "gain_range95": [
+        -0.021643910728222963,
+        0.021084779696986206
+      ],
+      "pays": 0.1868434472208057,
+      "paid_in_good_seasons": 0.15405432494737897
+    },
+    "peak_4_capped": {
+      "missed": 0.6968119713728042,
+      "missed_countries_equal": 0.701865282612303,
+      "gain_range95": [
+        -0.02460781750952064,
+        0.023014751129511977
+      ],
+      "pays": 0.17929627740948495,
+      "paid_in_good_seasons": 0.14322942768367244
+    },
+    "worst_month": {
+      "missed": 0.7137280416395576,
+      "missed_countries_equal": 0.7013623978978231,
+      "gain_range95": [
+        -0.05757349901500425,
+        0.020372376756881264
+      ],
+      "pays": 0.19760326364099948,
+      "paid_in_good_seasons": 0.16688383281547559
+    },
+    "early": {
+      "missed": 0.7443070917371503,
+      "missed_countries_equal": 0.7483019321649901,
+      "gain_range95": [
+        -0.09374107165144582,
+        -0.004570125480567597
+      ],
+      "pays": 0.2004589495155533,
+      "paid_in_good_seasons": 0.17871103538137717
+    },
+    "middle": {
+      "missed": 0.686402081977879,
+      "missed_countries_equal": 0.6999936713308673,
+      "gain_range95": [
+        -0.03991272449668024,
+        0.055060825043275155
+      ],
+      "pays": 0.2041305456399796,
+      "paid_in_good_seasons": 0.17349904780996292
+    },
+    "late": {
+      "missed": 0.7618737800910865,
+      "missed_countries_equal": 0.7512657707408102,
+      "gain_range95": [
+        -0.13348592726178835,
+        0.0022277862222564743
+      ],
+      "pays": 0.19454360020397757,
+      "paid_in_good_seasons": 0.17580435000501152
+    },
+    "total_mix0.25": {
+      "missed": 0.688028627195836,
+      "missed_countries_equal": 0.6765652353064355,
+      "gain_range95": [
+        -0.003869991794115184,
+        0.020653468697899247
+      ],
+      "pays": 0.18521162672106067,
+      "paid_in_good_seasons": 0.14302896662323344
+    },
+    "total_mix0.5": {
+      "missed": 0.6782693558880937,
+      "missed_countries_equal": 0.6700543308779844,
+      "gain_range95": [
+        -0.006237233485828115,
+        0.041612373882357806
+      ],
+      "pays": 0.18296787353391128,
+      "paid_in_good_seasons": 0.13771674852159968
+    },
+    "total_mix0.75": {
+      "missed": 0.6837996096291477,
+      "missed_countries_equal": 0.671457755404433,
+      "gain_range95": [
+        -0.025176602086438155,
+        0.04724486999860408
+      ],
+      "pays": 0.18194798572157062,
+      "paid_in_good_seasons": 0.14162573920016036
+    },
+    "total_mix1.0": {
+      "missed": 0.7042940793754067,
+      "missed_countries_equal": 0.6768503203002658,
+      "gain_range95": [
+        -0.06745363622656682,
+        0.04870285365975022
+      ],
+      "pays": 0.1733299337072922,
+      "paid_in_good_seasons": 0.13390798837325849
+    },
+    "capped_1.0_mix0.25": {
+      "missed": 0.6909564085881588,
+      "missed_countries_equal": 0.6988247670532695,
+      "gain_range95": [
+        -0.01974647072061229,
+        0.030731796865782812
+      ],
+      "pays": 0.179347271800102,
+      "paid_in_good_seasons": 0.1361130600380876
+    },
+    "capped_1.0_mix0.5": {
+      "missed": 0.6834743005855562,
+      "missed_countries_equal": 0.6881002401255072,
+      "gain_range95": [
+        -0.02061984260531556,
+        0.0461472234391361
+      ],
+      "pays": 0.17970423253442122,
+      "paid_in_good_seasons": 0.13470983261501454
+    },
+    "capped_1.0_mix0.75": {
+      "missed": 0.6685100845803513,
+      "missed_countries_equal": 0.6688544540608192,
+      "gain_range95": [
+        -0.022176038299393103,
+        0.07923312865816183
+      ],
+      "pays": 0.18001019887812342,
+      "paid_in_good_seasons": 0.13390798837325849
+    },
+    "capped_1.0_mix1.0": {
+      "missed": 0.6623292127521145,
+      "missed_countries_equal": 0.6612269856500286,
+      "gain_range95": [
+        -0.03037366482095073,
+        0.1024560142920791
+      ],
+      "pays": 0.1842937276899541,
+      "paid_in_good_seasons": 0.14152550866994087
+    },
+    "chosen_blind": {
+      "missed": 0.6837996096291477,
+      "missed_countries_equal": 0.6690090868173437,
+      "gain_range95": [
+        -0.04289969863603452,
+        0.06919434875475552
+      ],
+      "pays": 0.17822539520652728,
+      "paid_in_good_seasons": 0.13891951488423374
+    },
+    "learned_parts": {
+      "missed": 0.7329212752114509,
+      "missed_countries_equal": 0.7293861782908789,
+      "gain_range95": [
+        -0.08081991501441746,
+        0.004977548277529723
+      ],
+      "pays": 0.19464558898521162,
+      "paid_in_good_seasons": 0.1712939761451338
+    },
+    "learned_linear": {
+      "missed": 0.6971372804163956,
+      "missed_countries_equal": 0.6875879933529189,
+      "gain_range95": [
+        -0.03521170284997998,
+        0.032372400530914835
+      ],
+      "pays": 0.18883222845486997,
+      "paid_in_good_seasons": 0.15535732184023254
+    },
+    "learned_flexible": {
+      "missed": 0.7049446974625895,
+      "missed_countries_equal": 0.6923934060437652,
+      "gain_range95": [
+        -0.06284433143868268,
+        0.04410223866898043
+      ],
+      "pays": 0.20152983171851097,
+      "paid_in_good_seasons": 0.17139420667535332
+    }
+  },
+  "picked_for_each_country": {
+    "Angola": "capped_1.0_mix1.0",
+    "Burkina Faso": "capped_1.0_mix1.0",
+    "Ethiopia": "capped_1.0_mix1.0",
+    "Kenya": "capped_1.0_mix1.0",
+    "Madagascar": "capped_1.0_mix1.0",
+    "Mali": "capped_1.0_mix1.0",
+    "Mozambique": "capped_1.0_mix1.0",
+    "Nigeria": "capped_1.0_mix1.0",
+    "Somalia": "capped_1.0_mix1.0",
+    "South Sudan": "capped_1.0_mix1.0",
+    "Tanzania, United Republic of": "capped_1.0_mix1.0",
+    "Zambia": "total_mix0.5"
+  },
+  "failures_in_wetter_than_usual_seasons": 0.38223812621990894,
+  "same_for_severe": 0.35398230088495575,
+  "all_seasons_wetter_than_usual": 0.5104538500764916
+}

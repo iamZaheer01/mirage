@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mirage"
+version = "1.0.0"
+description = "When a crop really fails, how often does rainfall insurance pay nothing?"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "Mohammad Zaheer Shaik" }]
+dependencies = ["numpy>=2.0", "polars>=1.20", "rasterio>=1.4", "geopandas>=1.0", "pyogrio>=0.10", "shapely>=2.0", "scikit-learn>=1.5"]
+
+[project.urls]
+Homepage = "https://iamzaheer01.github.io/mirage/"
+Source = "https://github.com/iamZaheer01/mirage"
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[tool.setuptools]
+packages = ["mirage"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 110
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "NPY"]
