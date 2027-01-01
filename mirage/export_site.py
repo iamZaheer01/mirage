@@ -24,6 +24,7 @@ EQUAL_AREA = "+proj=laea +lat_0=0 +lon_0=18 +units=m"
 KILOMETRES = 1000.0
 LEFT, TOP, WIDTH, HEIGHT = -3950, 2750, 7750, 6700  # km from the map centre; the far north has no data
 SMOOTH = 3500  # metres
+FARMS = {"mechanized_rainfed": "mechanised farms", "traditional_rainfed": "traditional farms"}
 SHORT_NAMES = {"Tanzania, United Republic of": "Tanzania"}
 # Runs along the Mediterranean and the Red Sea, so only Africa is kept.
 AFRICA = shapely.Polygon(
@@ -146,11 +147,13 @@ def write_harvests(rows: pl.DataFrame, place: dict[str, int]) -> None:
         first = group.row(0, named=True)
         # A season's months can shift between years in the source, so each harvest names its own season.
         own = [number[key] for key in group.select(SEASON).iter_rows()]
+        farm = FARMS.get(first["crop_production_system"])
         records.append(
             {
                 "r": place[first["fnid"]],
                 "crop": first["product"],
                 "season": first["season_name"],
+                **({"farm": farm} if farm else {}),
                 "s": own[0] if len(set(own)) == 1 else own,
                 "y": group["harvest_year"].to_list(),
                 "kg": [round(v * 1000) for v in group["yield"]],

@@ -1,4 +1,4 @@
-import { FIRST, LAST, SEVERITY, build, byCountry, count, harvest, rainWords, sum, tally, tonnes, verdict, worst, yieldWords } from "./model.js";
+import { FIRST, LAST, SEVERITY, build, byCountry, count, harvest, label, rainWords, sum, tally, tonnes, verdict, worst, yieldWords } from "./model.js";
 
 const $ = (id) => document.getElementById(id);
 const SVG = "http://www.w3.org/2000/svg";
@@ -68,6 +68,7 @@ const hasCrop = (region) => !state.crop || model.byRegion[region].some((r) => r.
 
 function change(next, { keepPlaying = false } = {}) {
   if (!keepPlaying) stop();
+  hideTip();
   if ("region" in next || "crop" in next) state.record = null;
   if ("country" in next || "crop" in next || "region" in next) state.all = false;
   Object.assign(state, next);
@@ -212,7 +213,7 @@ function longTable(heads, rows) {
 
 function summaryLine(t) {
   if (!t.harvests) return ["No harvests on record", `Nothing was recorded for ${state.year} here. Try another year.`];
-  if (!t.failed) return ["No crops failed", `All ${count(t.harvests, "harvest", "harvests")} on record came in less than 30% below normal.`];
+  if (!t.failed) return ["No crops failed", t.harvests === 1 ? "The one harvest on record came in less than 30% below normal." : `All ${count(t.harvests, "harvest", "harvests")} on record came in less than 30% below normal.`];
   const title = t.unpaid === 0 ? "The insurance paid for every failure" : `The insurance paid nothing for ${t.unpaid} of ${count(t.failed, "failure", "failures")}`;
   return [title, `${count(t.harvests, "harvest", "harvests")} on record, ${t.failed} of them at least 30% below normal.`];
 }
@@ -244,7 +245,7 @@ function oneCountry() {
     el("div", { class: "verdict" }, el("h2", {}, `${name}, ${state.year}: ${title[0].toLowerCase()}${title.slice(1)}`), el("p", {}, line)),
     rows.length ? longTable([["Region"], ["Crop"], ["Below normal", "num"], ["Paid", "num"]], rows.map(({ record, h }) => el("tr", {},
       el("th", { scope: "row" }, button(regionOf(record.r).n, () => { change({ region: record.r }); pick(record); })),
-      el("td", {}, record.crop), el("td", { class: "num" }, `${h.loss}%`), el("td", { class: "num" }, h.pay > 0 ? `${h.pay}%` : "nothing")))) : null,
+      el("td", {}, label(model, record)), el("td", { class: "num" }, `${h.loss}%`), el("td", { class: "num" }, h.pay > 0 ? `${h.pay}%` : "nothing")))) : null,
   ];
 }
 
@@ -268,17 +269,15 @@ function oneRegion() {
   const options = model.byRegion[state.region].filter((r) => !state.crop || r.crop === state.crop);
   const shown = options.includes(state.record) ? state.record : worst(model, state.region, state.year, state.crop, state.contract)?.record ?? options[0];
   const h = harvest(model, shown, state.year, state.contract);
-  const twin = (r) => options.filter((o) => o.crop === r.crop).length > 1;
-  const label = (r) => (twin(r) ? `${r.crop}, ${r.season}` : r.crop);
   const out = [crumbs()];
   if (options.length > 1) out.push(el("div", { class: "tabs", role: "group", "aria-label": "Harvest" }, ...options.map((r) => {
-    const tab = button(label(r), () => pick(r), ""); tab.setAttribute("aria-pressed", r === shown); return tab;
+    const tab = button(label(model, r), () => pick(r), ""); tab.setAttribute("aria-pressed", r === shown); return tab;
   })));
   if (h) out.push(el("div", { class: "verdict" }, el("h2", {}, verdict(h)),
-    el("p", {}, `${label(shown)}, ${regionOf(state.region).n}, ${state.year}: ${yieldWords(h.loss)}. Rain from ${h.season.from} to ${h.season.to} was ${rainWords(h.rank, h.season.years)}.`)));
+    el("p", {}, `${label(model, shown)}, ${regionOf(state.region).n}, ${state.year}: ${yieldWords(h.loss)}. Rain from ${h.season.from} to ${h.season.to} was ${rainWords(h.rank, h.season.years)}.`)));
   else {
     const near = shown.y.reduce((a, b) => (Math.abs(b - state.year) < Math.abs(a - state.year) ? b : a));
-    out.push(el("div", { class: "verdict" }, el("h2", {}, `No ${shown.crop.toLowerCase()} harvest on record for ${state.year}`),
+    out.push(el("div", { class: "verdict" }, el("h2", {}, `No ${label(model, shown).toLowerCase()} harvest on record for ${state.year}`),
       el("p", {}, button(`Go to ${near}, the nearest year on record`, () => { const keep = shown; change({ year: near }); pick(keep); }))));
   }
   out.push(...charts(shown, h?.season ?? shown.seasonAt(shown.y.length - 1)), records(shown));

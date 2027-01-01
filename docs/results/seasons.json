@@ -1,0 +1,22 @@
+{
+  "as_published": {
+    "failures": 5903,
+    "missed": 0.6579705234626461,
+    "luck": 0.7988257517494091
+  },
+  "starts_a_month_later": {
+    "failures": 5903,
+    "missed": 0.6725393867524987,
+    "luck": 0.7996959444790227
+  },
+  "ends_a_month_earlier": {
+    "failures": 5903,
+    "missed": 0.651363713366085,
+    "luck": 0.797489115439151
+  },
+  "both": {
+    "failures": 5903,
+    "missed": 0.6679654413010334,
+    "luck": 0.7989280489218952
+  }
+}

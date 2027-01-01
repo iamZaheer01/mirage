@@ -126,3 +126,5 @@ No rule, line or definition may change after this.
   question 2 of the final test. This departs from the rule above, which sent plant health to the locked
   countries only if it succeeded overall. It is tested there as a separate, narrower question.
 - The final test was run once on 2 January 2027. See `FINAL.md`.
+- After the final test, a check was added for a weakness the plan had missed: the season months in the harvest
+  data are not exact growing dates. Nothing else changed. See the end of `FINAL.md`.

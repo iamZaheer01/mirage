@@ -25,6 +25,15 @@ export function harvest(model, record, year, contract) {
     mm: season.mm[k], rank: season.rank[k] };
 }
 
+/** A harvest's name, with its season or kind of farm added where the crop alone would fit two harvests. */
+export function label(model, record) {
+  const twins = model.byRegion[record.r].filter((r) => r !== record && r.crop === record.crop);
+  if (!twins.length) return record.crop;
+  const extra = twins.some((r) => r.season !== record.season) ? [record.season] : [];
+  if (twins.some((r) => r.season === record.season) && record.farm) extra.push(record.farm);
+  return [record.crop, ...extra].join(", ");
+}
+
 /** The worst harvest of a region in a year: what colours the map. */
 export function worst(model, region, year, crop, contract) {
   let best = null;

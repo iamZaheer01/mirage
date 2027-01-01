@@ -2,7 +2,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
-import { build, byCountry, harvest, rainWords, sum, tally, verdict, worst, yieldWords } from "../web/model.js";
+import { build, byCountry, harvest, label, rainWords, sum, tally, verdict, worst, yieldWords } from "../web/model.js";
 
 const read = (path) => JSON.parse(readFileSync(new URL(`../${path}`, import.meta.url), "utf8"));
 const model = build(read("web/data/map.json"), read("web/data/harvests.json"));
@@ -56,4 +56,11 @@ test("sentences say the right thing at the edges", () => {
   assert.equal(yieldWords(-12), "12% above normal");
   assert.equal(yieldWords(0), "about normal");
   assert.match(verdict({ state: "paid", pay: 63 }), /paid 63% of the cover/);
+});
+
+test("no region has two harvests with the same name", () => {
+  for (const records of model.byRegion) {
+    const names = records.map((r) => label(model, r));
+    assert.equal(new Set(names).size, names.length, names.join(" / "));
+  }
 });

@@ -15,14 +15,15 @@ nothing](docs/map.jpg)
 
 ## Result
 
-The insurance tested here pays when a region's season is among its driest 1 in 5 years.
+The insurance tested here is a typical contract: it pays when a region's season is among its driest 1 in 5 years. It
+is worked out from rainfall records. No real policies or payments are used.
 
 | Crop failures that got nothing | Countries used for design | Countries kept unseen | Random years |
 |---|---|---|---|
 | All failures | 69.6% of 3,074 | **61.7% of 2,829** | about 80% |
 | Severe failures, half the crop or more | 66.5% of 1,469 | 54.7% of 1,253 | about 80% |
 
-Across all 24 countries it paid nothing in **3,884 of 5,903 failures, about two in three**. So the rain number does
+Across all 24 countries it would have paid nothing in **3,884 of 5,903 failures, about two in three**. So the rain number does
 carry information, but far less than a farmer would hope. The 95% range on the unseen countries is 55% to 69%.
 
 ## What didn't work
@@ -48,7 +49,8 @@ Both stories, with numbers, are in [the design notes](docs/DESIGN.md) and [the f
 - Pests, war, floods and prices also ruin harvests. This insurance isn't meant to cover those, and the data doesn't
   say which cause it was.
 - Harvests are regional averages. A single farm can do much better or worse.
-- These are typical contract designs, not any company's real product.
+- The harvest data's planting and harvest months tell seasons apart but aren't exact growing dates. Moving the rain
+  season by a month, in a check added after the final test, gives 65% to 67% unpaid, against 66% as published.
 - Only maize, sorghum and millet. Records are thinner before 1997 and after 2017.
 
 ## Run it
@@ -77,6 +79,7 @@ python -m mirage.study                   # the main result, first 12 countries
 python -m mirage.design                  # the smarter rainfall rules
 python -m mirage.design_green            # satellite plant health
 python -m mirage.final                   # rehearse the final test on the first 12 countries
+python -m mirage.check_seasons           # does moving the season by a month matter?
 python -m mirage.export_site             # rebuild the map's data
 ```
 
